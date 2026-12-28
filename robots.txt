@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://simpsongifts.go.altare.global/sitemap.xml
